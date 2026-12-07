@@ -1,0 +1,12 @@
+{
+  "cells_matched": 48,
+  "cells_total": 48,
+  "dcb_zero_at_barrier_all_T": true,
+  "invariance_max_abs_deviation_over_r_alpha_grid": 0.0,
+  "invariance_pairs_checked": 20,
+  "ordering_across_bcy_preserved": true,
+  "ratio_T5_over_T1_max": 0.447213595499958,
+  "ratio_T5_over_T1_min": 0.44721359549995787,
+  "ratio_expected_1_over_sqrt5": 0.4472135954999579,
+  "scaling_max_abs_deviation": 1.1102230246251565e-16
+}

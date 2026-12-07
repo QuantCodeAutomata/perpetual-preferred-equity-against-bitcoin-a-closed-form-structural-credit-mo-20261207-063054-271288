@@ -1,0 +1,18 @@
+{
+  "base_case_signs_match_table6": true,
+  "dcb_r_alpha_invariant": true,
+  "price_yield_spread_T_invariance_max_abs": 0.0,
+  "star_cell_all_negative": true,
+  "star_cell_max": -0.15378996282747193,
+  "star_cell_max_at_bcy_r": [
+    50.0,
+    0.08
+  ],
+  "star_cell_min": -0.4722996640987853,
+  "star_cell_min_at_bcy_r": [
+    2.0,
+    0.03
+  ],
+  "sweep_checks": 10560,
+  "sweep_checks_agreeing": 10560
+}

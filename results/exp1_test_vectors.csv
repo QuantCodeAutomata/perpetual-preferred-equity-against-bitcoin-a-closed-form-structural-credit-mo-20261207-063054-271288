@@ -1,0 +1,5 @@
+vector,computed,rounded,printed,match
+price(5),98.296437,98.296000,98.296000,True
+"price(5, v_b=20.0)",62.656577,62.657000,62.657000,True
+dcb(10),2.059495,2.059000,2.059000,True
+"breach_prob(2, t=1.0)",0.165657,0.165700,0.165700,True

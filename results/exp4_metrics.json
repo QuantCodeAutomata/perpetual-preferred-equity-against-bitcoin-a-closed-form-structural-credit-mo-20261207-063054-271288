@@ -1,0 +1,17 @@
+{
+  "betas": {
+    "0.4": 0.5499999999999998,
+    "0.5": 0.352,
+    "0.6": 0.24444444444444444
+  },
+  "cells_matched": 36,
+  "cells_total": 36,
+  "concave_all_sigma": true,
+  "dcb_ratio_40_over_50_max_dev": 2.220446049250313e-16,
+  "dcb_ratio_60_over_50_max_dev": 1.1102230246251565e-16,
+  "price_decreasing_in_sigma_all_bcy": true,
+  "share_bcy50_sigma40": 0.883703539365444,
+  "share_bcy50_sigma50": 0.7476736773223811,
+  "share_bcy50_sigma60": 0.6156771368534713,
+  "share_loss_40_to_60_pp": 26.802640251197275
+}

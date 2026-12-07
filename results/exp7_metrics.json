@@ -1,0 +1,32 @@
+{
+  "cells_matched": 9,
+  "cells_total": 9,
+  "column_shift_max_abs_deviation": 0.0,
+  "dcb_at_adjusted_barrier": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "dcb_kappa_formula_abs_error": 0.0,
+  "identity_grid_points": 491,
+  "identity_max_abs_deviation": 0.0,
+  "kappa2_bcy2_price": 0.0,
+  "kappa2_bcy5_price": 62.656577213143244,
+  "kappas_checked": [
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "price_at_barrier_each_kappa": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "test_vector_price_5_vb20": 62.657
+}

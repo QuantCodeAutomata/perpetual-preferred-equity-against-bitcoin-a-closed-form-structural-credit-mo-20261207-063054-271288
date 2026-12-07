@@ -1,0 +1,23 @@
+{
+  "barrier_row": [
+    10.0,
+    7.5,
+    5.0,
+    2.5,
+    0.0
+  ],
+  "barrier_row_expected": [
+    10.0,
+    7.5,
+    5.0,
+    2.5,
+    0.0
+  ],
+  "cells_matched": 60,
+  "cells_total": 60,
+  "dcb_alpha_invariant": true,
+  "spread_bcy1": 10.0,
+  "spread_bcy50": 2.52326322677618,
+  "spread_bcy50_pct_of_price": 1.4849202980604719,
+  "spread_identity_max_abs_error": 1.3322676295501878e-14
+}

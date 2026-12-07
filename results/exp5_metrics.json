@@ -1,0 +1,28 @@
+{
+  "asymptotes": {
+    "0.03": 333.33333333333337,
+    "0.044": 227.27272727272728,
+    "0.06": 166.66666666666669,
+    "0.08": 125.0
+  },
+  "bcy1_row_all_zero": true,
+  "betas": {
+    "0.03": 0.24,
+    "0.044": 0.352,
+    "0.06": 0.48,
+    "0.08": 0.64
+  },
+  "cells_matched": 48,
+  "cells_total": 48,
+  "dcb_invariant_to_r": true,
+  "dpdr_max_dense_grid": -44.33495339529969,
+  "dpdr_max_on_table_grid": -115.02199912236222,
+  "dpdr_negative_on_dense_grid": true,
+  "dpdr_negative_on_table_grid": true,
+  "price_bcy2_r3": 51.08489587915762,
+  "price_bcy2_r8": 44.78588140231848,
+  "price_bcy50_r3": 202.97885851937653,
+  "price_bcy50_r8": 114.77721539579478,
+  "rise_pct_bcy2_r8_to_r3": 14.064732633604148,
+  "rise_pct_bcy50_r8_to_r3": 76.8459513671154
+}

@@ -1,0 +1,19 @@
+{
+  "F_at_barrier": "R",
+  "F_limit_infinity": "C/r",
+  "barrier_row_max_abs_error": 0.0,
+  "deep_monotone": true,
+  "deep_share_bcy1e6": 0.992273194149043,
+  "deep_share_bcy50": 0.7476736773223811,
+  "eventual_breach_max_z": 0.8708285193130322,
+  "eventual_breach_one_above_threshold": true,
+  "high_vol_monotone": true,
+  "high_vol_price_sigma10": 0.7810593998711848,
+  "high_vol_share_sigma60": 0.6156771368534713,
+  "low_vol_monotone": true,
+  "low_vol_price_sigma0.001": 227.27272727272728,
+  "low_vol_share_sigma40": 0.883703539365444,
+  "ode_residual": "0",
+  "ode_residual_is_zero": true,
+  "sigma_star": 0.2966479394838265
+}

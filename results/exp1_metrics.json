@@ -1,0 +1,21 @@
+{
+  "asymptote": 227.27272727272728,
+  "breach_factor_ratio_expected": 0.7834971869493408,
+  "breach_factor_ratio_mean": 0.7834971869493407,
+  "edge_conventions": {
+    "dcb_below_barrier_raises": true,
+    "price_at_barrier_equals_recovery_alpha0": true,
+    "price_at_barrier_equals_recovery_alpha1": true,
+    "price_at_barrier_equals_recovery_alpha_half": true,
+    "price_below_barrier_raises": true,
+    "price_kappa2_below_barrier_raises": true
+  },
+  "price_bcy10": 126.22016648429347,
+  "price_bcy50": 169.9258357550866,
+  "price_curve_concave": true,
+  "price_curve_increasing": true,
+  "table_cells_matched": 231,
+  "table_cells_total": 231,
+  "test_vectors_matched": 4,
+  "test_vectors_total": 4
+}

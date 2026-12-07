@@ -1,0 +1,18 @@
+{
+  "barrier_row": [
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "bcy50_dcb_T5": 3.499019747872145,
+  "bcy50_prob_T10": 0.013354217378609794,
+  "bcy50_share_of_asymptote": 0.7476736773223811,
+  "cells_matched": 30,
+  "cells_total": 30,
+  "curves_tend_to_one": true,
+  "dcb_sqrtT_scaling_max_abs_deviation": 8.881784197001252e-16,
+  "dividend_scaling_max_abs_deviation": 2.842170943040401e-14,
+  "probabilities_rise_with_T": true
+}
