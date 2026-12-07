@@ -26,6 +26,11 @@ def breach_factor_and_price(rng: np.random.Generator) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def _z(p: float, exact: float, se: float, n_paths: int) -> float:
+    """Standardised error; the standard error is floored at the binomial value at the closed form so rare-event cells with no simulated hit stay finite."""
+    return (p - exact) / max(se, math.sqrt(exact * (1.0 - exact) / n_paths))
+
+
 def first_passage_distribution(rng: np.random.Generator) -> pd.DataFrame:
     """Finite-horizon first passage under physical drifts (A.12) and the drift-suppressed law (A.14)."""
     rows = []
@@ -39,7 +44,7 @@ def first_passage_distribution(rng: np.random.Generator) -> pd.DataFrame:
                 exact = (model.breach_prob(bcy, C.SIGMA_BASE, t) if mu is None
                          else fp.finite_horizon_hit_prob(x0, log_drift, C.SIGMA_BASE, t))
                 rows.append({"setting": "drift-suppressed" if mu is None else f"mu={mu}", "BCY0": bcy, "T": t,
-                             "simulated": p, "se": se, "closed_form": exact, "z": (p - exact) / se})
+                             "simulated": p, "se": se, "closed_form": exact, "z": _z(p, exact, se, C.MC_N_PATHS_FINITE)})
     return pd.DataFrame(rows)
 
 
@@ -54,7 +59,7 @@ def discretisation_bias(rng: np.random.Generator) -> pd.DataFrame:
                 for t, (p, se) in sim.items():
                     exact = model.breach_prob(bcy, C.SIGMA_BASE, t)
                     rows.append({"BCY0": bcy, "T": t, "dt": dt, "bridge": bridge, "simulated": p, "se": se,
-                                 "closed_form": exact, "bias": p - exact, "z": (p - exact) / se})
+                                 "closed_form": exact, "bias": p - exact, "z": _z(p, exact, se, C.MC_N_PATHS_BIAS)})
     return pd.DataFrame(rows)
 
 

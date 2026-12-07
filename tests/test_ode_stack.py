@@ -3,6 +3,7 @@
 import numpy as np
 import pytest
 
+from data.generate_synthetic import generate_barrier_hit_times
 from src import first_passage as fp
 from src import model, ode_checks as O, stack as S
 
@@ -61,7 +62,7 @@ def test_vega_peak_at_one_over_beta():
 def test_nested_breach_ordering_on_paths():
     rng = np.random.default_rng(1)
     s = S.stack_quantities([4, 3, 3], 3.0)
-    tau = S.simulate_first_passage(s["K"], 30.0, 0.044, 0.5, 1 / 50, 10.0, 2000, rng)
+    tau = generate_barrier_hit_times(s["K"], 30.0, 0.044, 0.5, 1 / 50, 10.0, 2000, rng)
     assert np.all(tau[:, 1:] <= tau[:, :-1])
 
 

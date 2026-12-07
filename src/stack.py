@@ -50,27 +50,3 @@ def dq_dsigma(bcy: np.ndarray, r: float, sigma: float) -> np.ndarray:
 def vega_magnitude(c_i: float, length: np.ndarray, r: float, sigma: float) -> np.ndarray:
     """c_i L e^{-beta L} (vega magnitude up to the common factor 4/sigma^3), L = ln BCY_i."""
     return c_i * length * np.exp(-model.beta(r, sigma) * length)
-
-
-def simulate_first_passage(barriers: np.ndarray, v0: float, nu: float, sigma: float, dt: float,
-                           horizon: float, n_paths: int, rng: np.random.Generator,
-                           chunk: int = 20_000) -> np.ndarray:
-    """First grid time at which V <= each barrier, GBM with drift nu; shape (n_paths, n_barriers).
-
-    Exact log-Euler steps; np.inf when the barrier is not hit before `horizon`.
-    """
-    n_steps = int(round(horizon / dt))
-    out = np.full((n_paths, len(barriers)), np.inf)
-    logb = np.log(np.asarray(barriers, dtype=float))
-    for start in range(0, n_paths, chunk):
-        m = min(chunk, n_paths - start)
-        logv = np.full(m, np.log(v0))
-        res = np.full((m, len(barriers)), np.inf)
-        for k in range(1, n_steps + 1):
-            logv += (nu - 0.5 * sigma ** 2) * dt + sigma * np.sqrt(dt) * rng.standard_normal(m)
-            hit = (logv[:, None] <= logb[None, :]) & np.isinf(res)
-            res[hit] = k * dt
-            if np.all(np.isfinite(res[:, -1])) and np.all(np.isfinite(res)):
-                break
-        out[start:start + m] = res
-    return out

@@ -5,6 +5,7 @@ import math
 import numpy as np
 import pandas as pd
 
+from data.generate_synthetic import generate_hitting_times
 from exp.common import save_metrics, save_table
 from src import config as C
 from src import first_passage as fp
@@ -44,7 +45,7 @@ def eventual_breach() -> pd.DataFrame:
     rows = []
     for s in C.EB_SIGMAS:
         drift = C.R_BASE - 0.5 * s ** 2
-        tau = fp.simulate_hitting_times(x0, drift, s, C.EB_DT, C.EB_T_MAX, C.EB_N_PATHS, rng, bridge=True)
+        tau = generate_hitting_times(x0, drift, s, C.EB_DT, C.EB_T_MAX, C.EB_N_PATHS, rng, bridge=True)
         p = float((tau <= C.EB_T_MAX).mean())
         rows.append({"sigma": s, "above_threshold": s ** 2 > 2 * C.R_BASE, "mc_prob_by_Tmax": p,
                      "mc_se": math.sqrt(p * (1 - p) / C.EB_N_PATHS),

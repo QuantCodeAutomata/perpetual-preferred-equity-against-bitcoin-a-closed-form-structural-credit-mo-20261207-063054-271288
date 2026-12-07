@@ -3,6 +3,7 @@
 import numpy as np
 import pandas as pd
 
+from data.generate_synthetic import generate_barrier_hit_times
 from exp.common import plt, save_figure, save_metrics, save_table
 from src import config as C
 from src import model, stack as S
@@ -59,7 +60,7 @@ def nested_breach() -> dict[str, float]:
     for divs in C.STACKS:
         s = S.stack_quantities(list(divs), C.STACK_MC_COVERAGE)
         v0 = C.STACK_MC_COVERAGE * sum(divs)
-        tau = S.simulate_first_passage(s["K"], v0, C.R_BASE, C.SIGMA_BASE, C.STACK_MC_DT, C.STACK_MC_T,
+        tau = generate_barrier_hit_times(s["K"], v0, C.R_BASE, C.SIGMA_BASE, C.STACK_MC_DT, C.STACK_MC_T,
                                        C.STACK_MC_PATHS, rng)
         violations += int((tau[:, 1:] > tau[:, :-1]).sum())  # tau_{i+1} must not exceed tau_i
         paths += tau.shape[0]

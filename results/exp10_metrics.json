@@ -1,0 +1,56 @@
+{
+  "bias_bridge": {
+    "max_abs_z": 2.3934256732056443,
+    "n": 12,
+    "share_within_2se": 0.9166666666666666,
+    "share_within_3se": 1.0
+  },
+  "bias_bridge_mean_by_dt": {
+    "0.00025": 0.0007666129150587834,
+    "0.001": 0.0008791129150587907,
+    "0.004": 0.0006916129150587891
+  },
+  "bias_discrete": {
+    "max_abs_z": 10.230136628139826,
+    "n": 12,
+    "share_within_2se": 0.3333333333333333,
+    "share_within_3se": 0.4166666666666667
+  },
+  "bias_discrete_mean_by_dt": {
+    "0.00025": -0.002235887084941203,
+    "0.001": -0.0035508870849411947,
+    "0.004": -0.006680887084941211
+  },
+  "breach_factor": {
+    "max_abs_z": 1.2116189866250637,
+    "n": 10,
+    "share_within_2se": 1.0,
+    "share_within_3se": 1.0
+  },
+  "drift_suppressed": {
+    "max_abs_z": 2.0625117913299764,
+    "n": 15,
+    "share_within_2se": 0.9333333333333333,
+    "share_within_3se": 1.0
+  },
+  "max_frac_unbreached": 0.012935,
+  "peak_memory_MiB": 163.19921875,
+  "physical_drift": {
+    "max_abs_z": 1.790539635970269,
+    "n": 45,
+    "share_within_2se": 1.0,
+    "share_within_3se": 1.0
+  },
+  "price_alpha0": {
+    "max_abs_z": 1.19021754794558,
+    "n": 5,
+    "share_within_2se": 1.0,
+    "share_within_3se": 1.0
+  },
+  "price_alpha1": {
+    "max_abs_z": 1.2116189866248641,
+    "n": 5,
+    "share_within_2se": 1.0,
+    "share_within_3se": 1.0
+  }
+}
